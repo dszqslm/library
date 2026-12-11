@@ -9,7 +9,6 @@ TEST_CASE("hasher") {
     using hshr = hasher<998244353>;
 
     const std::string str("abaaba");
-
     hshr hs(std::begin(str), std::end(str));
 
     CHECK(hs.qry(0, 3) == hs.qry(3, 6));

@@ -10,7 +10,6 @@ std::vector<std::int32_t> z_fn(It it_1, It it_2) {
     const std::int32_t n = it_2 - it_1;
     std::int32_t l = 0;
     std::int32_t r = 0;
-
     std::vector<std::int32_t> z(n);
 
     for (std::int32_t i = 1; i < n; ++i) {

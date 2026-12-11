@@ -17,7 +17,6 @@ TEST_CASE("comb") {
     CHECK(cb.inv_f(120) == mint(476753735));
 
     cb = comb<mint>(22);
-
     cb.reserve(100);
 
     CHECK(cb.f(5) == mint(120));

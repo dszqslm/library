@@ -22,7 +22,6 @@ TEST_CASE("fft") {
     CHECK(poly == std::vector({mint(3), mint(7), mint(4), mint(2)}));
 
     poly.assign({mint(4), mint(-2), mint(3), mint(), mint(), mint(), mint(), mint()});
-
     poly = fft(poly, 0, rts);
 
     for (std::int32_t i = 0; i < 8; ++i) {

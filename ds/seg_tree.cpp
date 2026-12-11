@@ -58,7 +58,6 @@ namespace seg_tree {
 
         const std::int32_t msk = (1 << log_2((nd_1 - 1) ^ nd_2)) - 1;
         const std::int32_t amt = !rev ? 1 : -1;
-
         std::int32_t bs = !rev ? nd_1 - 1 : nd_2;
         std::int32_t nd = (!rev ? -nd_1 : nd_2) & msk;
 

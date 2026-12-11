@@ -18,7 +18,6 @@ private:
         std::chrono::steady_clock::now().time_since_epoch().count()
     );
     static inline std::vector pows = {mint(1)};
-
     static inline const mint base = mint(std::uniform_int_distribution(256, MOD - 2)(rng));
 
 public:

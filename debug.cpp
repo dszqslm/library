@@ -154,11 +154,9 @@ namespace debug {
     template <typename T>
     std::string fmt(const std::complex<T>& val) {
 
-        const T imag = std::imag(val);
+        const T im = std::imag(val);
 
-        return fmt(
-            std::real(val)
-        ) + ' ' + (imag >= 0 ? '+' : '-') + ' ' + fmt(std::abs(imag)) + 'i';
+        return fmt(std::real(val)) + ' ' + (im >= 0 ? '+' : '-') + ' ' + fmt(std::abs(im)) + 'i';
 
     }
 
