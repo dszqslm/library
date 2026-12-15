@@ -6,13 +6,11 @@
 template <typename T>
 class comb {
 
-private:
+public:
 
+    std::int32_t sz;
     std::vector<T> fact;
     std::vector<T> ifact;
-    std::int32_t sz;
-
-public:
 
     explicit comb() : fact({T(1)}), ifact({T(1)}), sz(1) {}
 

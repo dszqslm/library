@@ -10,7 +10,7 @@
 template <std::int32_t MOD>
 class hasher {
 
-private:
+public:
 
     using mint = mod_int<MOD>;
 
@@ -19,8 +19,6 @@ private:
     );
     static inline std::vector pows = {mint(1)};
     static inline const mint base = mint(std::uniform_int_distribution(256, MOD - 2)(rng));
-
-public:
 
     template <typename It>
     static std::int32_t hash(It it_1, It it_2) {
