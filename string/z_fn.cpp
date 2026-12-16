@@ -12,6 +12,8 @@ std::vector<std::int32_t> z_fn(It it_1, It it_2) {
     std::int32_t r = 0;
     std::vector<std::int32_t> z(n);
 
+    z[0] = n;
+
     for (std::int32_t i = 1; i < n; ++i) {
         if (i < r) {
             z[i] = std::min(z[i - l], r - i);
